@@ -1,15 +1,61 @@
-Hi there 👋 It's me Baranitharan
+ <div align="center">
 
-Software developer 
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
-                                                
-- 🌱 I’m currently learning and Teaching reactjs 
-### I code in
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-programming.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" />  
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/><img height="50" width="50" src="https://img.icons8.com/color/48/000000/react-native.png"/>  
+# 👋 Hi, I'm Baranitharan
 
-### IDE and Tools I Use
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/pycharm.png"/> <img height="50" src="https://img.icons8.com/officel/480/null/java-eclipse.png"/> <img height="50" width="50" src="https://img.icons8.com/doodle/48/000000/adobe-photoshop.png"/>  
+### Aspiring Data Analyst | Business Analytics Enthusiast
+
+**Turning Data into Insights & Insights into Decisions.**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Data+Analysis+%7C+Business+Intelligence;Always+Learning.+Always+Building." alt="Typing animation"/>
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+Final-year ECE student at **QSpiders, Coimbatore**, developing skills in Data Analytics and Business Intelligence.
+
+I enjoy exploring data, identifying patterns, and solving business problems through analytical thinking.
+
+- 📊 Focus: Data Analytics & Business Analytics
+- 🐍 Languages: Python & SQL
+- 📈 Tools: Excel, Power BI, Pandas & NumPy
+- 🎯 Goal: Building data-driven solutions to real-world problems.
+
+---
+
+### ⚡ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| 🎵 Spotify Track Analysis | Track popularity and artist performance analysis | Python, Pandas, MySQL |
+| 📚 Legal RAG Analyzer | AI-powered legal document question answering | Python, Streamlit, ChromaDB |
+| 📊 Business Data Analysis | Data cleaning, exploration and business insights | SQL, Excel, Power BI |
 
 
+### 🤝 Let's Connect
 
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="YOUR_YOUTUBE_URL"><img src="https://img.shields.io/badge/YouTube-TechieBrother-FF0000?style=for-the-badge&logo=youtube"/></a>
+
+**Learning • Analysing • Building • Growing 🚀**
+
+</div>
